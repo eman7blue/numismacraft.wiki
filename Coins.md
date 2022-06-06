@@ -1051,3 +1051,5 @@ Here is a complete list of all 2037 coins I added:
 * Standing Liberty Quarter | 1929 | S
 * Standing Liberty Quarter | 1930 |  
 * Standing Liberty Quarter | 1930 | S
+
+Continues on [Coins 2](https://github.com/eman7blue/numismacraft/wiki/Coins-2)
