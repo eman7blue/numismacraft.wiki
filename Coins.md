@@ -1,7 +1,7 @@
 Here is a complete list of all 2037 coins I added:
 
-Flying Eagle Penny | 1857 |  
-Flying Eagle Penny | 1858 |  
+Flying Eagle Penny | 1857 |
+Flying Eagle Penny | 1858 |
 Liberty with Headdress Cent (Indian Head Penny) | 1859 |  
 Liberty with Headdress Cent (Indian Head Penny) | 1860 |  
 Liberty with Headdress Cent (Indian Head Penny) | 1861 |  
