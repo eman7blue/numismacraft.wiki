@@ -1,3 +1,5 @@
+Continuing from page 1
+
 * Washington Quarter | 1932 |  
 * Washington Quarter | 1932 | D
 * Washington Quarter | 1932 | S
